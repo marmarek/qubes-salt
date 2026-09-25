@@ -5,3 +5,9 @@ include:
   project: QubesOS/qubes-continuous-integration
 - file: /r4.3/gitlab-vm.yml
   project: QubesOS/qubes-continuous-integration
+- file: /devel/gitlab-base.yml
+  project: QubesOS/qubes-continuous-integration
+- file: /devel/gitlab-host.yml
+  project: QubesOS/qubes-continuous-integration
+- file: /devel/gitlab-vm.yml
+  project: QubesOS/qubes-continuous-integration
