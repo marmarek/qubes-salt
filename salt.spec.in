@@ -42,6 +42,7 @@ Source22: %{name}.sysusers
 
 Patch0: contextvars.patch
 Patch2: 0002-Hide-known-DeprecationWarning-related-to-PEP-594.patch
+Patch3: 0001-Hide-known-DeprecationWarning-related-to-pyOpenSSL.patch
 Patch6: 0001-Drop-versioned-dependencies.patch
 Patch7: 0002-Drop-Windows-dependencies.patch
 BuildArch: noarch
